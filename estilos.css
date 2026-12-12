@@ -1,0 +1,136 @@
+:root {
+    --primario: #0b5cad;
+    --fondo: #f4f6f8;
+    --blanco: #ffffff;
+    --texto: #1f2933;
+    --suave: #475569;
+    --borde: #64748b;
+    --error: #b42318;
+    --exito: #067647;
+    --espacio: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: var(--espacio);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    background: var(--fondo);
+    color: var(--texto);
+}
+
+.tarjeta {
+    max-width: 600px;
+    margin: 32px auto;
+    padding: 32px;
+    background: var(--blanco);
+    border-radius: 16px;
+    box-shadow: 0 4px 16px #00000015;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+.ayuda {
+    color: var(--suave);
+}
+
+section {
+    margin-top: 24px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    min-height: 44px;
+    padding: 12px;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    min-height: 44px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.principal {
+    width: 100%;
+    margin-top: 16px;
+    background: var(--primario);
+    color: var(--blanco);
+    border: none;
+    font-weight: bold;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+    background: var(--fondo);
+    border-radius: 8px;
+}
+
+li span {
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+.eliminar {
+    color: var(--error);
+    background: var(--blanco);
+    border: 1px solid var(--error);
+}
+
+:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 3px;
+}
+
+#mensaje {
+    min-height: 24px;
+    font-weight: bold;
+}
+
+.exito {
+    color: var(--exito);
+}
+
+.error {
+    color: var(--error);
+}
+
+.info {
+    color: var(--primario);
+}
+
+#vacio {
+    color: var(--suave);
+}

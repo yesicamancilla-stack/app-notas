@@ -1,22 +1,39 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>App Notas</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis notas</title>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <h1>Mis notas</h1>
-  <input id="nota" placeholder="Escribe una nota">
-  <button onclick="agregar()">Agregar</button>
-  <ul id="lista"></ul>
-  <script>
-    function agregar() {
-      const texto = document.getElementById("nota").value;
-      const item = document.createElement("li");
-      item.textContent = texto;
-      document.getElementById("lista").appendChild(item);
-    }
-  </script>
+    <main class="tarjeta">
+        <h1>Mis notas</h1>
+        <p class="ayuda">Organiza tus ideas y actividades pendientes.</p>
+
+        <section>
+            <h2>1. Nueva nota</h2>
+
+            <form id="formulario" novalidate>
+                <label for="nota">Escribe tu nota</label>
+                <input type="text" id="nota"
+                       placeholder="Ejemplo: Estudiar UX/UI" required>
+
+                <button type="submit" class="principal">
+                    Agregar nota
+                </button>
+            </form>
+
+            <p id="mensaje" role="status"></p>
+        </section>
+
+        <section>
+            <h2>2. Notas registradas</h2>
+            <p id="vacio">Todavía no tienes notas registradas.</p>
+            <ul id="lista"></ul>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
 </body>
 </html>
